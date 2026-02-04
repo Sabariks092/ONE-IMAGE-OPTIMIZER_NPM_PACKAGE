@@ -1,0 +1,23 @@
+# Test folders
+imagescompress/
+imgfolderrename/
+emptythefolder/
+webpconverter/
+
+# Development files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test files
+test/
+*.test.js

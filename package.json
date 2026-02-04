@@ -1,0 +1,41 @@
+{
+  "name": "one-image-optimizer",
+  "version": "1.0.2",
+  "description": "Optimize PNG, JPEG images by compressing them and converting them to webp format.",
+  "keywords": [
+    "npm",
+    "image",
+    "optimizer",
+    "webp",
+    "compress",
+    "tool"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git@github-sabari:Sabariks092/ONE-IMAGE-OPTIMIZER_NPM_PACKAGE.git"
+  },
+  "license": "MIT",
+  "author": "Your Name",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "bin": {
+    "one-image-optimizer": "bin/one-image-optimizer.js",
+    "oio-compress": "bin/compress.js",
+    "oio-webp": "bin/webp.js",
+    "oio-rename": "bin/rename.js",
+    "oio-empty": "bin/empty-folders.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "dependencies": {
+    "sharp": "^0.33.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.5",
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
